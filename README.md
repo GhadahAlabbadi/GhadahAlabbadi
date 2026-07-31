@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi, I'm Ghadah Alabbadi 👋
 
-<!--
-**GhadahAlabbadi/GhadahAlabbadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+Computer Science Graduate passionate about backend development and building practical software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Backend Developer
+- 🐍 Python
+- ☕️ Java
+- 🌱 Currently learning Django and Web Development using Python
+- 🚀 Interested in FinTech and Digital Transformation
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+- Java
+- Python
+- JavaScript
+- PHP
+
+### Web Development
+- HTML
+- CSS
+- Django *(Learning)*
+
+### Databases
+- SQL
+- MySQL
+- Oracle
+
+### Tools
+- Git
+- GitHub
+- Power BI
+
+---
+
+## 📱 Featured Project
+
+### Emaa Application (Graduation Project)
+
+A mobile application designed to facilitate communication for people with hearing and speech disabilities using an Arabic Sign Language avatar.
+
+Technologies
+- Flutter
+- Dart
+- Firebase
+- JavaScript
+- HTML
+- CSS
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/ghadah-alabbadi
+- Email: ghadah.au4@gmail.com
